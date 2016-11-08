@@ -9,7 +9,7 @@
  1. Record and change Medications:  Patient or Provider adding new medication to patient’s (“active”) medication list.
        - Requires write access to patient's data
  1.  Actors: Providers/Patient/EHR
- 1.  Resources
+ 1.  FHIR Resources
       - MedicationStatement  (Most common)
       - MedicationRequest   (Nee MedicationOrder)
       - Medication
