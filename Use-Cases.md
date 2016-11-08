@@ -1,1 +1,9 @@
-#Use Cases
+##1.	Patient and Provider access to a patient’s active and historical medication list
+
+1.	This use case adopts the [Use cases for the Argonaut Project](http://argonautwiki.hl7.org/images/e/ec/Argonaut_UseCasesV1-1.pdf) specifically within the scope of accessing medication lists as prescribed in [Meaningful Use 2015 §?170.302(d)](https://www.healthit.gov/sites/default/files/2015Ed_CCG_a7-Medication-list.pdf). ___Maintain active medication list. Enable a user to record, change, and access a patient's active medication list as well as medication history: (i) Ambulatory setting. Over multiple encounters; or (ii) Inpatient setting. For the duration of an entire hospitalization.___
+ - Definitions:
+      - Active Medication List – A list of medications that a given patient is currently taking. 
+      - Medication history - include a record of prior modifications to a patient’s medications
+      - __Question for group__: do we want to add proposed medications to create a third option of "all medication" = past present and future?
+   1. Data Access and Retrieval which is documented in the US-Core Profiles for [Medication Statement](http://ig.fhir.me/Healthedata1/US-Core/StructureDefinition-us-core-medicationstatement.html) and [MedicationRequest](http://ig.fhir.me/Healthedata1/US-Core/StructureDefinition-us-core-medicationrequest.html)
+
