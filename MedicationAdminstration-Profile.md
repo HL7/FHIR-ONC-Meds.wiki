@@ -24,7 +24,7 @@ The following data-elements are mandatory (i.e data MUST be present). These are 
 
 In addition, the following data-elements must be [supported](http://hl7.org/FHIR/us/daf/2016Sep/daf-core.html#mustsupport).
 
-*’If the data is present, Patient shall include:**
+*’If the data is present, MedicationAdministration shall include:**
 
 1. who administrated
 2. dosage information
