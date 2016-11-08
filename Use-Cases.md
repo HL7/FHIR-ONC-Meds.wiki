@@ -14,7 +14,7 @@
       - MedicationRequest   (Nee MedicationOrder)
       - Medication
       - MedicationAdministration ( less common - context: inpatient)
-      - MedicationDispense (less common)
+      - MedicationDispense (least common - is not widely adopted)
 
 
 
