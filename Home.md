@@ -13,12 +13,12 @@ In addition to implementing the existing US-Core medication Profiles, the DAF DS
 
 Contents:
 
-1. Use Cases:
-1. Guidance and Profiles for
+1. [Use Cases](https://github.com/Healthedata1/FHIR-ONC-Meds/wiki/Use-Cases):
+1. [Guidance and Profiles](https://github.com/Healthedata1/FHIR-ONC-Meds/wiki/Guidance-and-Profiles) for
    1. MedicationAdministration
    1. MedicationDispense
    1. Medication Lists
       - Active
       - Medication History
       - All medications
-1. Lifecycle Diagrams for Medication Resources
+1. [Lifecycle Diagrams](https://github.com/Healthedata1/FHIR-ONC-Meds/wiki/Lifecycle-Diagrams) for Medication Resources
