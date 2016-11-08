@@ -6,7 +6,7 @@
       - MedicationRequest to MedicationDispense/Admin
       - MedicationRequest to MedicationStatement
       - MedicationDispense/Admin to MedicationStatement
-  -	May need to give some additional guidance surrounding use of MedicationStatement  (  derivedFrom )
+  -	May need to give some additional guidance surrounding use of MedicationStatement  ( e.g. using the  `derivedFrom` element )
   -	Resource Mappings (Possibly in scope.)
   -	How to treat the not given.
 
