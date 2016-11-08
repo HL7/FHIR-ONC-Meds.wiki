@@ -1,6 +1,7 @@
 #1. Life-cycle Diagrams for Medication Resources
   - Guidance on transitioning data from one Pharmacy resource to another
 
+![Lifecycle Resource ](https://github.com/Healthedata1/FHIR-ONC-Meds/blob/master/Lifecycle%20Diagram%20for%20med%20resources.png)
 
       - MedicationRequest to MedicationDispense/Admin
       - MedicationRequest to MedicationStatement
